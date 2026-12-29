@@ -1,0 +1,13 @@
+diff --git a/scripts/train.sh b/scripts/train.sh
+index f0a215a..e13f3e3 100644
+--- a/scripts/train.sh
++++ b/scripts/train.sh
+@@ -63,7 +63,7 @@ printf '%s\n' training >"$out_dir/status"
+   --stage1-tokens "$stage1_tokens" --decay-tokens "$decay_tokens" \
+   --mix-start-tokens "$mix_start_tokens" \
+   --micro-batch 20 --grad-accum 4 --seq-len 2048 \
+-  --lr 6e-4 --muon-lr 8e-4 --warmup-tokens "$warmup_tokens" \
++  --lr 7.5e-4 --muon-lr 1.0e-3 --warmup-tokens "$warmup_tokens" \
+   --attn flash --loss-backend liger --dtype bf16 \
+   --sampled-softmax pr360 --full-softmax-at-decay \
+   --compile --compile-mode max-autotune-no-cudagraphs \
